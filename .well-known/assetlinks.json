@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.relataria.app",
+      "sha256_cert_fingerprints": [
+        "9C:13:06:D5:9D:C9:6D:24:BE:D4:D1:81:55:5F:91:C1:71:BE:29:BC:50:92:CC:C0:29:91:D7:05:8B:6E:C0:2D",
+        "1F:88:11:CC:52:D5:A5:50:52:02:7A:ED:2F:9D:FA:FA:54:40:5E:76:83:F2:46:EC:84:4A:EC:FC:38:86:E5:C6"
+      ]
+    }
+  }
+]
